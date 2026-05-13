@@ -27,7 +27,7 @@ app.post("/sum", async (req, res) => {
       a: parsedResponse.data.a,
       b: parsedResponse.data.b,
       result: answer,
-      // js: "STRING"
+      js: "STRING"
     },
   });
 
